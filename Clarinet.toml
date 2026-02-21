@@ -33,6 +33,10 @@ epoch = "latest"
 path = "contracts/reputation-nft.clar"
 epoch = "latest"
 
+[contracts.water-rights-escrow]
+path = "contracts/water-rights-escrow.clar"
+epoch = "latest"
+
 [repl.analysis]
 passes = ["check_checker"]
 check_checker = { trusted_sender = false, trusted_caller = false, callee_filter = false }
